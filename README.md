@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I’m currently a student at Saveetha Engineering College<br>Pursuing B.Tech in Artificial Intelligence & Machine Learning<br>👯 I’m looking to collaborate on<br>🤝 Team-based projects (Full Stack, Web Development)<br>🌱 I’m currently learning<br>💻 Full Stack Development<br><br> Ask me about<br>🌐 Web Development Basics<br>⚡ Fun fact<br>I enjoy building real-world tech projects and learning by doing 🚀
+🎓 I’m currently a student at Saveetha Engineering College<br>Pursuing B.Tech in Artificial Intelligence & Machine Learning<br><br> I’m looking to collaborate on Team-based projects (Full Stack, Web Development)<br><br> I’m currently learning 💻 Full Stack Development<br><br> Ask me about 🌐 Web Development Basics<br> Fun fact<br>I enjoy   real-world tech projects and learning by doing 🚀
 
 
 ## 🌐 Socials:
